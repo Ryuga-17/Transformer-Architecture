@@ -1,0 +1,26 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets and Large Files
+archive*.zip
+clean_train.en
+clean_train.mr
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Trained Models
+*.pth
+*.pt
+*.model
+*.vocab
+
+# System Files
+.DS_Store
+.vscode/
+DailyDialog.code-workspace
